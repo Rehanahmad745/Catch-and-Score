@@ -1,6 +1,6 @@
 # Catch & Score
 
-A falling-object game written entirely in **8086 assembly (NASM)** for DOS, built for the Computer Organization & Assembly Language course at FAST-NUCES Lahore.
+A falling-object game written entirely in **8088 assembly (NASM)** for DOS, built for the Computer Organization & Assembly Language course at FAST-NUCES Lahore.
 
 Move a bucket with the arrow keys, catch the falling coins and gems to score points, and avoid the bombs. You have 2 minutes to get the highest score you can.
 
